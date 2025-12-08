@@ -1,2 +1,2 @@
-# Data_analytics_course_work
+# Data_engineering_course
 Adding a new repo with studywork
